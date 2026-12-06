@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie's Paradise Restaurant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+        }
+
+        /* Navigation */
+
+        nav {
+            background-color: #222;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: orange;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Home */
+
+        .home {
+            height: 450px;
+            background: linear-gradient(
+                rgba(0,0,0,0.6),
+                rgba(0,0,0,0.6)
+            ), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400");
+
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            padding-top: 140px;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: orange;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* About */
+
+        .about {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .about h1, .menu h1, .contact h1 {
+            color: #e65c00;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* Menu */
+
+        .menu {
+            padding: 50px;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .food {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .food img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .food h2 {
+            margin: 15px;
+        }
+
+        .food p {
+            margin-bottom: 12px;
+        }
+
+        .food h3 {
+            color: #e65c00;
+            margin-bottom: 20px;
+        }
+
+        /* Offers */
+
+        .offers {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        .offers h1 {
+            color: orange;
+            margin-bottom: 20px;
+        }
+
+        /* Contact */
+
+        .contact {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .contact p {
+            line-height: 2;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .menu-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width: 500px) {
+            .menu-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+        <h2>Foodie's Paradise</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <h1>Welcome to Foodie's Paradise</h1>
+
+        <p>Delicious Food, Beautiful Moments</p>
+
+        <a href="#menu" class="btn">Explore Menu</a>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h1>About Our Restaurant</h1>
+
+        <p>
+            Welcome to Foodie's Paradise Restaurant.
+
+            We provide fresh, tasty and delicious food
+            for our customers.
+
+            Our restaurant offers a comfortable environment,
+            quality food and excellent service.
+
+            Visit us and enjoy your favourite dishes.
+        </p>
+
+    </section>
+
+    <!-- Menu Section -->
+
+    <section class="menu" id="menu">
+
+        <h1>Our Special Menu</h1>
+
+        <div class="menu-container">
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+
+                <h2>Cheese Burger</h2>
+
+                <p>Fresh burger with cheese.</p>
+
+                <h3>₹149</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+                <h2>Veg Pizza</h2>
+
+                <p>Delicious pizza with cheese.</p>
+
+                <h3>₹199</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500">
+
+                <h2>Hakka Noodles</h2>
+
+                <p>Hot noodles with vegetables.</p>
+
+                <h3>₹129</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500">
+
+                <h2>Healthy Salad</h2>
+
+                <p>Fresh and healthy salad.</p>
+
+                <h3>₹99</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500">
+
+                <h2>Sweet Dessert</h2>
+
+                <p>Delicious creamy dessert.</p>
+
+                <h3>₹119</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+            <div class="food">
+
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500">
+
+                <h2>Special Pizza</h2>
+
+                <p>Special pizza with fresh toppings.</p>
+
+                <h3>₹249</h3>
+
+                <a href="#contact" class="btn">Order Now</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Offers Section -->
+
+    <section class="offers" id="offers">
+
+        <h1>Special Offers</h1>
+
+        <h2>Get 20% Discount on Your First Visit!</h2>
+
+        <p>Enjoy delicious food with exciting offers.</p>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <h1>Contact Us</h1>
+
+        <h2>Foodie's Paradise</h2>
+
+        <p>Address: Pune, Maharashtra</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Email: foodiesparadise@gmail.com</p>
+
+        <p>Opening Hours: 10 AM - 11 PM</p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Foodie's Paradise. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
